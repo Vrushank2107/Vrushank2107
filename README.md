@@ -263,30 +263,59 @@ I maintain a personal homelab to gain practical experience with Linux administra
 
 ### Programming Languages
 
-\<p> \<img src="[https://img.shields.io/badge/C-0B1220?style=for-the-badge&logo=c&logoColor=A8B9CC](https://img.shields.io/badge/C-0B1220?style=for-the-badge\&logo=c\&logoColor=A8B9CC)"/> \<img src="[https://img.shields.io/badge/C++-0B1220?style=for-the-badge&logo=cplusplus&logoColor=00599C](https://img.shields.io/badge/C++-0B1220?style=for-the-badge\&logo=cplusplus\&logoColor=00599C)"/> \<img src="[https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-0B1220?style=for-the-badge\&logo=python\&logoColor=3776AB)"/> \<img src="[https://img.shields.io/badge/Java-0B1220?style=for-the-badge&logo=openjdk&logoColor=ED8B00](https://img.shields.io/badge/Java-0B1220?style=for-the-badge\&logo=openjdk\&logoColor=ED8B00)"/> \<img src="[https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)"/> \<img src="[https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6](https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge\&logo=typescript\&logoColor=3178C6)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/C-0B1220?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
+  <img src="https://img.shields.io/badge/C++-0B1220?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=3776AB"/>
+  <img src="https://img.shields.io/badge/Java-0B1220?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/>
+  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
+</p>
 
 ### Frontend Development
 
-\<p> \<img src="[https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E34F26](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge\&logo=html5\&logoColor=E34F26)"/> \<img src="[https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=1572B6](https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge\&logo=css3\&logoColor=1572B6)"/> \<img src="[https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-0B1220?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/> \<img src="[https://img.shields.io/badge/Next.js-0B1220?style=for-the-badge&logo=next.js&logoColor=FFFFFF](https://img.shields.io/badge/Next.js-0B1220?style=for-the-badge\&logo=next.js\&logoColor=FFFFFF)"/> \<img src="[https://img.shields.io/badge/Tailwind_CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4](https://img.shields.io/badge/Tailwind_CSS-0B1220?style=for-the-badge\&logo=tailwindcss\&logoColor=06B6D4)"/> \<img src="[https://img.shields.io/badge/Bootstrap-0B1220?style=for-the-badge&logo=bootstrap&logoColor=7952B3](https://img.shields.io/badge/Bootstrap-0B1220?style=for-the-badge\&logo=bootstrap\&logoColor=7952B3)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E34F26"/>
+  <img src="https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=1572B6"/>
+  <img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-0B1220?style=for-the-badge&logo=next.js&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4"/>
+  <img src="https://img.shields.io/badge/Bootstrap-0B1220?style=for-the-badge&logo=bootstrap&logoColor=7952B3"/>
+</p>
 
 ### Backend Development
 
-\<p> \<img src="[https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=nodedotjs&logoColor=339933](https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge\&logo=nodedotjs\&logoColor=339933)"/> \<img src="[https://img.shields.io/badge/Express.js-0B1220?style=for-the-badge&logo=express&logoColor=FFFFFF](https://img.shields.io/badge/Express.js-0B1220?style=for-the-badge\&logo=express\&logoColor=FFFFFF)"/> \<img src="[https://img.shields.io/badge/Spring_Boot-0B1220?style=for-the-badge&logo=springboot&logoColor=6DB33F](https://img.shields.io/badge/Spring_Boot-0B1220?style=for-the-badge\&logo=springboot\&logoColor=6DB33F)"/> \<img src="[https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=009688](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge\&logo=fastapi\&logoColor=009688)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=nodedotjs&logoColor=339933"/>
+  <img src="https://img.shields.io/badge/Express.js-0B1220?style=for-the-badge&logo=express&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-0B1220?style=for-the-badge&logo=springboot&logoColor=6DB33F"/>
+  <img src="https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=009688"/>
+</p>
 
 ### Databases & ORM
 
-\<p>
-\<img src="[https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=4169E1](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge\&logo=postgresql\&logoColor=4169E1)"/>
-\<img src="[https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1](https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge\&logo=mysql\&logoColor=4479A1)"/>
-\<img src="[https://img.shields.io/badge/MongoDB-0B1220?style=for-the-badge&logo=mongodb&logoColor=47A248](https://img.shields.io/badge/MongoDB-0B1220?style=for-the-badge\&logo=mongodb\&logoColor=47A248)"/>
-\<img src="[https://img.shields.io/badge/SQLite-0B1220?style=for-the-badge&logo=sqlite&logoColor=003B57](https://img.shields.io/badge/SQLite-0B1220?style=for-the-badge\&logo=sqlite\&logoColor=003B57)"/>
-\<img src="[https://img.shields.io/badge/Prisma-0B1220?style=for-the-badge&logo=prisma&logoColor=FFFFFF](https://img.shields.io/badge/Prisma-0B1220?style=for-the-badge\&logo=prisma\&logoColor=FFFFFF)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
+  <img src="https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
+  <img src="https://img.shields.io/badge/MongoDB-0B1220?style=for-the-badge&logo=mongodb&logoColor=47A248"/>
+  <img src="https://img.shields.io/badge/SQLite-0B1220?style=for-the-badge&logo=sqlite&logoColor=003B57"/>
+  <img src="https://img.shields.io/badge/Prisma-0B1220?style=for-the-badge&logo=prisma&logoColor=FFFFFF"/>
+</p>
 
 ### Infrastructure & Development Tools
 
-\<p> \<img src="[https://img.shields.io/badge/Linux-0B1220?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Linux-0B1220?style=for-the-badge\&logo=linux\&logoColor=FCC624)"/> \<img src="[https://img.shields.io/badge/Bash-0B1220?style=for-the-badge&logo=gnubash&logoColor=4EAA25](https://img.shields.io/badge/Bash-0B1220?style=for-the-badge\&logo=gnubash\&logoColor=4EAA25)"/> \<img src="[https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/Docker-0B1220?style=for-the-badge\&logo=docker\&logoColor=2496ED)"/> \<img src="[https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-0B1220?style=for-the-badge\&logo=git\&logoColor=F05032)"/> \<img src="[https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge\&logo=github\&logoColor=FFFFFF)"/> \<img src="[https://img.shields.io/badge/GitHub_Actions-0B1220?style=for-the-badge&logo=githubactions&logoColor=2088FF](https://img.shields.io/badge/GitHub_Actions-0B1220?style=for-the-badge\&logo=githubactions\&logoColor=2088FF)"/> \<img src="[https://img.shields.io/badge/AWS-0B1220?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900](https://img.shields.io/badge/AWS-0B1220?style=for-the-badge\&logo=amazonwebservices\&logoColor=FF9900)"/> \<img src="[https://img.shields.io/badge/Nginx-0B1220?style=for-the-badge&logo=nginx&logoColor=009639](https://img.shields.io/badge/Nginx-0B1220?style=for-the-badge\&logo=nginx\&logoColor=009639)"/> \<img src="[https://img.shields.io/badge/Vercel-0B1220?style=for-the-badge&logo=vercel&logoColor=FFFFFF](https://img.shields.io/badge/Vercel-0B1220?style=for-the-badge\&logo=vercel\&logoColor=FFFFFF)"/> \<img src="[https://img.shields.io/badge/Postman-0B1220?style=for-the-badge&logo=postman&logoColor=FF6C37](https://img.shields.io/badge/Postman-0B1220?style=for-the-badge\&logo=postman\&logoColor=FF6C37)"/> \</p>
-
+<p>
+  <img src="https://img.shields.io/badge/Linux-0B1220?style=for-the-badge&logo=linux&logoColor=FCC624"/>
+  <img src="https://img.shields.io/badge/Bash-0B1220?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
+  <img src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032"/>
+  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-0B1220?style=for-the-badge&logo=githubactions&logoColor=2088FF"/>
+  <img src="https://img.shields.io/badge/AWS-0B1220?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
+  <img src="https://img.shields.io/badge/Nginx-0B1220?style=for-the-badge&logo=nginx&logoColor=009639"/>
+  <img src="https://img.shields.io/badge/Vercel-0B1220?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/Postman-0B1220?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
+</p>
 ---
 
 ## `$ cat learning-roadmap.md`
