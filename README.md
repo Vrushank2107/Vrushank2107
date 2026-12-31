@@ -36,47 +36,54 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 
 <h2 align="center">⚡ Engineering Focus</h2>
 
-<table width="100%"> <tr> <td width="50%" valign="top">
-
-<h3 align="center">◈ Software Engineering</h3>
-
-- Backend development
-- REST API architecture
-- Full-stack applications
-- Database design
-- System design
-
-</td> <td width="50%" valign="top">
-
-<h3 align="center">◈ Cloud & Infrastructure</h3>
-
-- Linux administration
-- Docker and containers
-- Cloud computing
-- Infrastructure automation
-- Monitoring and reliability
-
-</td> </tr> <tr> <td width="50%" valign="top">
-
-<h3 align="center">◈ AI Engineering</h3>
-
-- LLM integration
-- AI-powered applications
-- Hybrid AI inference
-- Intelligent model routing
-- Autonomous agents and memory
-
-</td> <td width="50%" valign="top">
-
-<h3 align="center">◈ Security Engineering</h3>
-
-- Network security
-- Linux security
-- Secure communication
-- Authentication and authorization
-- Infrastructure security
-
-</td> </tr> </table>
+<div align="center">
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">◈ Software Engineering</h3>
+      <ul>
+        <li>Backend development</li>
+        <li>REST API architecture</li>
+        <li>Full-stack applications</li>
+        <li>Database design</li>
+        <li>System design</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">◈ Cloud &amp; Infrastructure</h3>
+      <ul>
+        <li>Linux administration</li>
+        <li>Docker and containers</li>
+        <li>Cloud computing</li>
+        <li>Infrastructure automation</li>
+        <li>Monitoring and reliability</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">◈ AI Engineering</h3>
+      <ul>
+        <li>LLM integration</li>
+        <li>AI-powered applications</li>
+        <li>Hybrid AI inference</li>
+        <li>Intelligent model routing</li>
+        <li>Autonomous agents and memory</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">◈ Security Engineering</h3>
+      <ul>
+        <li>Network security</li>
+        <li>Linux security</li>
+        <li>Secure communication</li>
+        <li>Authentication and authorization</li>
+        <li>Infrastructure security</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+</div>
 
 ---
 
@@ -84,7 +91,9 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 
 <h3 align="center">01 · AI & Intelligent Systems</h3>
 
-<table width="100%"> <tr> <td width="50%" valign="top">
+<div align="center">
+
+<table align="center" width="100%"> <tr> <td width="50%" valign="top">
 
 <h3>🤖 JARVIS</h3>
 
@@ -120,9 +129,13 @@ Academic machine learning and deep learning project focused on respiratory disea
 
 </td> </tr> </table>
 
+</div>
+
 <h3 align="center">02 · Infrastructure & Systems Engineering</h3>
 
-<table width="100%"> <tr> <td width="50%" valign="top">
+<div align="center">
+
+<table align="center" width="100%"> <tr> <td width="50%" valign="top">
 
 <h3>☁️ Homelab Portal</h3>
 
@@ -172,9 +185,13 @@ Backend and real-time communication infrastructure for CoreLink, featuring REST 
 
 </td> </tr> </table>
 
+</div>
+
 <h3 align="center">03 · Full-Stack Applications</h3>
 
-<table width="100%"> <tr> <td width="50%" valign="top">
+<div align="center">
+
+<table align="center" width="100%"> <tr> <td width="50%" valign="top">
 
 <h3>📦 AssetFlow</h3>
 
@@ -215,6 +232,8 @@ Collaborative skill-exchange and learning platform connecting students, professi
 <p align="center"> <a href="https://github.com/Vrushank2107/SkillBridgeX">View Repository →</a> </p>
 
 </td> </tr> </table>
+
+</div>
 
 <details> <summary><b>Explore Additional Projects</b></summary>
 
@@ -291,7 +310,7 @@ Collaborative skill-exchange and learning platform connecting students, professi
 
 <p align="center"> Working towards becoming an <b>AI-Resilient Cloud-Native Platform Engineer with a strong security foundation.</b> </p>
 
-<table width="100%"> <tr> <th align="center">Engineering Area</th> <th align="center">Learning Direction</th> </tr> <tr> <td align="center">Programming</td> <td>C++, Python, Go</td> </tr> <tr> <td align="center">Systems</td> <td>Linux, Bash, Operating Systems, Networking</td> </tr> <tr> <td align="center">Backend</td> <td>APIs, databases, distributed systems</td> </tr> <tr> <td align="center">Cloud</td> <td>AWS and cloud architecture</td> </tr> <tr> <td align="center">Infrastructure</td> <td>Docker, Kubernetes, Terraform</td> </tr> <tr> <td align="center">Security</td> <td>Cloud security, DevSecOps</td> </tr> <tr> <td align="center">AI</td> <td>LLMs, intelligent agents, AI automation</td> </tr> </table>
+<table align="center" width="100%"> <tr> <th align="center">Engineering Area</th> <th align="center">Learning Direction</th> </tr> <tr> <td align="center">Programming</td> <td>C++, Python, Go</td> </tr> <tr> <td align="center">Systems</td> <td>Linux, Bash, Operating Systems, Networking</td> </tr> <tr> <td align="center">Backend</td> <td>APIs, databases, distributed systems</td> </tr> <tr> <td align="center">Cloud</td> <td>AWS and cloud architecture</td> </tr> <tr> <td align="center">Infrastructure</td> <td>Docker, Kubernetes, Terraform</td> </tr> <tr> <td align="center">Security</td> <td>Cloud security, DevSecOps</td> </tr> <tr> <td align="center">AI</td> <td>LLMs, intelligent agents, AI automation</td> </tr> </table>
 
 <p align="center"> <b>Currently focusing on:</b> Linux fundamentals, networking, systems programming, and backend engineering. </p>
 
