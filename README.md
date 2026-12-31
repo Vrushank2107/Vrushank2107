@@ -1,226 +1,389 @@
-<h1 align="center">Hi 👋, I'm Vrushank Solanki</h1>
+&#x20;\<div align="center">
 
-<h3 align="center">
-🚀 Full Stack Developer | 🔐 Cybersecurity Learner | 🤖 AI & Software Engineering Enthusiast
-</h3>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:102A43,100:087E9B&height=190&section=header&text=VRUSHANK%20SOLANKI&fontSize=42&fontColor=E2F3FF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20CLOUD%20%7C%20SECURITY&descSize=14&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080F1C,50:102A43,100:087E9B\&height=190\&section=header\&text=VRUSHANK%20SOLANKI\&fontSize=42\&fontColor=E2F3FF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20CLOUD%20%7C%20SECURITY\&descSize=14\&descAlignY=58\&animation=fadeIn)" width="100%" alt="Midnight engineering banner"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Computer+Engineering+Student;Full+Stack+Developer;Cybersecurity+Learner;AI+Project+Builder;Java+%7C+React+%7C+Next.js+%7C+Spring+Boot;Building+Scalable+Real+World+Projects&center=true&width=750&height=45">
-</p>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Software+%26+Backend+Engineering;AI-Powered+Systems+%26+Intelligent+Agents;Cloud-Native+%26+Platform+Engineering;Linux+%7C+Infrastructure+%7C+Cybersecurity](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Computer+Engineering+Student;Software+%26+Backend+Engineering;AI-Powered+Systems+%26+Intelligent+Agents;Cloud-Native+%26+Platform+Engineering;Linux+%7C+Infrastructure+%7C+Cybersecurity)" alt="Typing animation"/>
 
-<p align="center">
-  <a href="https://github.com/Vrushank2107">
-    <img src="https://img.shields.io/github/followers/Vrushank2107?label=Followers&style=for-the-badge" />
-  </a>
+# Hi, I'm Vrushank Solanki 👋
 
-  <a href="https://www.linkedin.com/in/vrushank-solanki-226953347?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
+### Computer Engineering Student | Software Engineering Enthusiast
 
-  <img src="https://komarev.com/ghpvc/?username=Vrushank2107&label=Profile+Views&style=for-the-badge" />
-</p>
+**Building intelligent software, reliable infrastructure, and secure systems.**
 
----
+\<p>
+\<a href="[https://github.com/Vrushank2107](https://github.com/Vrushank2107)">
+\<img src="[https://img.shields.io/github/followers/Vrushank2107?style=for-the-badge&logo=github&label=Followers&color=0E7490&labelColor=080F1C](https://img.shields.io/github/followers/Vrushank2107?style=for-the-badge\&logo=github\&label=Followers\&color=0E7490\&labelColor=080F1C)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/vrushank-solanki-226953347/](https://www.linkedin.com/in/vrushank-solanki-226953347/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080F1C](https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=080F1C)"/>
+\</a>
+\<a href="mailto\:vrushank6272\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080F1C](https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=080F1C)"/>
+\</a>
+\<img src="[https://komarev.com/ghpvc/?username=Vrushank2107&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Vrushank2107\&style=for-the-badge\&color=0E7490\&label=PROFILE+VIEWS)"/>
+\</p>
 
-# 💫 About Me
-
-🎓 Computer Engineering Student focused on software engineering and scalable application development.  
-💻 Passionate about Full Stack Development, Backend Engineering, AI Systems, and Cybersecurity.  
-🔐 Currently learning Ethical Hacking, Linux, Operating Systems, Networking, and Security Concepts.  
-🤖 Exploring Artificial Intelligence, Machine Learning, and intelligent automation systems.  
-⚡ Strong interest in building production-level applications with modern technologies and clean architecture.  
-📚 Continuously improving Data Structures, DBMS, OOP, and System Design concepts.  
+\</div>
 
 ---
 
-# 🧠 Currently Learning
+## `$ whoami`
 
-- Advanced Full Stack Development
-- Spring Boot & REST API Architecture
-- Cybersecurity & Ethical Hacking
-- Database Management Systems (DBMS)
-- Data Structures & Algorithms
-- Linux & Shell Scripting
-- AI & Deep Learning
-- System Design Fundamentals
+I'm a Computer Engineering student at **Government Engineering College, Bharuch**, passionate about software engineering and understanding the systems that power modern technology.
 
----
+I enjoy developing full-stack applications, designing backend architectures, building AI-powered solutions, and experimenting with Linux, networking, and self-hosted infrastructure.
 
-# 🛠️ Tech Stack
+My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engineering and Security**.
 
-## 👨‍💻 Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
-</p>
+- 🎓 Pursuing B.Tech in Computer Engineering (2024–2028).
+- 💻 Interested in backend engineering, scalable applications, and system design.
+- 🤖 Building AI-powered applications and intelligent agent systems.
+- 🐧 Exploring Linux administration, networking, and infrastructure.
+- ☁️ Interested in cloud computing, DevOps, and platform engineering.
+- 🔐 Exploring cybersecurity and infrastructure security.
+- ⚡ Enjoy solving practical engineering problems through hands-on projects.
 
-## 🌐 Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" />
-</p>
+## `$ cat engineering-focus.txt`
 
-## ⚙️ Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
-</p>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-## 🗄️ Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase" />
-</p>
+### ◈ Software Engineering
 
-## 🔐 Cybersecurity & Operating Systems
-<p>
-<img src="https://skillicons.dev/icons?i=linux,bash,kali" />
-</p>
+- Backend development
+- REST API architecture
+- Full-stack applications
+- Database design
+- System design
 
-## 🛠️ Tools & Platforms
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
-</p>
+\</td>
+\<td width="50%" valign="top">
 
----
+### ◈ Cloud & Infrastructure
 
-# 🚀 Featured Projects
+- Linux administration
+- Docker and containers
+- Cloud computing
+- Infrastructure automation
+- Monitoring and reliability
 
----
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-## 📦 Smart Inventory Management System
-🔹 Inventory and order management application  
-🔹 Admin dashboard, authentication, and discount calculation  
-🔹 Built using Next.js, Prisma, and PostgreSQL  
+### ◈ AI Engineering
 
----
+- LLM integration
+- AI-powered applications
+- Hybrid AI inference
+- Intelligent model routing
+- Autonomous agents and memory
 
-## 🎫 Smart Event Ticketing System
-🔹 Full-stack event booking platform using Next.js & PostgreSQL  
-🔹 QR-code ticket generation and dynamic pricing  
-🔹 Waitlist automation and role-based access control  
+\</td>
+\<td width="50%" valign="top">
 
----
+### ◈ Security Engineering
 
-## 🧠 Traffic-AI System
-🔹 AI-powered traffic accident detection system  
-🔹 Deep Learning using ResNet50 + LSTM  
-🔹 Real-time video sequence analysis and classification  
+- Network security
+- Linux security
+- Secure communication
+- Authentication and authorization
+- Infrastructure security
 
----
-
-## 🔄 Skill Swap Platform
-🔹 Collaborative skill exchange platform  
-🔹 User profiles, skill matching, and responsive design  
-🔹 Full-stack architecture with modern UI/UX  
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📄 CV Generator
-🔹 Dynamic Resume Builder with PDF export  
-🔹 Multiple professional templates and responsive UI  
-🔹 Built using React and React PDF Renderer  
+## `$ ls ~/featured-projects`
+
+### 01 — AI & Intelligent Systems
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🤖 JARVIS
+
+Personal AI assistant featuring persistent memory, voice interaction, hybrid local and cloud AI models, intelligent model routing, conversational history, and approval-based autonomous agents.
+
+**Technologies**
+
+`Next.js` `FastAPI` `Python` `PostgreSQL` `Docker`
+
+[View Repository →](https://github.com/Vrushank2107/Jarvis)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🛡️ NetSage
+
+AI-driven multi-vendor network security compliance auditor that analyzes Cisco and Juniper configurations, interprets unfamiliar commands, performs security assessments, and generates remediation recommendations.
+
+**Technologies**
+
+`Python` `FastAPI` `React` `TypeScript` `AI`
+
+[View Repository →](https://github.com/Vrushank2107/NetSage)
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2">
+
+### 🧬 Respiratory Disease Classification
+
+Academic machine learning and deep learning project focused on respiratory disease classification using lung sounds, audio feature extraction, data preprocessing, model evaluation, and result visualization.
+
+**Technologies:** `Python` `Jupyter Notebook` `Machine Learning` `Deep Learning`
+
+[View Repository →](https://github.com/Vrushank2107/Respiratory-Disease-Classification)
+
+\</td>
+\</tr>
+\</table>
+
+### 02 — Infrastructure & Systems Engineering
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### ☁️ Homelab Portal
+
+Self-hosted Ubuntu Server management and monitoring dashboard featuring real-time system telemetry, Docker management, service health monitoring, and infrastructure analytics.
+
+**Technologies**
+
+`React` `TypeScript` `Express` `Docker` `Beszel`
+
+[View Repository →](https://github.com/Vrushank2107/homelab-portal)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🔗 CoreLink
+
+Secure cross-platform remote computer management platform featuring real-time device communication, centralized monitoring, controlled command execution, and audit logging.
+
+**Technologies**
+
+`TypeScript` `WebSockets` `PostgreSQL` `Prisma`
+
+[View Repository →](https://github.com/Vrushank2107/CoreLink)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🖥️ BootLink
+
+Mobile application for remotely managing a dual-boot Linux PC through SSH and Tailscale, including OS switching, remote reboot, shutdown, and system monitoring.
+
+**Technologies**
+
+`React Native` `Expo` `TypeScript` `SSH`
+
+[View Repository →](https://github.com/Vrushank2107/BootLink)
+
+\</td>
+\<td width="50%" valign="top">
+
+### ⚙️ CoreLink API & Gateway
+
+Backend and real-time communication infrastructure for CoreLink, featuring REST APIs, device authentication, WebSocket communication, secure pairing, heartbeat monitoring, and command forwarding.
+
+**Technologies**
+
+`TypeScript` `Fastify` `WebSockets` `PostgreSQL` `Prisma`
+
+[API Repository →](https://github.com/Vrushank2107/CoreLink-Api) · [Gateway →](https://github.com/Vrushank2107/CoreLink-Gateway)
+
+\</td>
+\</tr>
+\</table>
+
+### 03 — Full-Stack Applications
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📦 AssetFlow
+
+Enterprise asset and resource management platform supporting asset tracking, resource booking, maintenance scheduling, audits, reporting, and role-based access control.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Docker`
+
+[View Repository →](https://github.com/Vrushank2107/assetflow)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🌍 GlobeTrotter
+
+Personalized travel planning platform for discovering destinations, organizing multi-city trips, creating itineraries, managing budgets, and visualizing travel plans.
+
+`TypeScript` `Full-Stack Development`
+
+[View Repository →](https://github.com/Vrushank2107/GlobeTrotter)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📍 GeoMatchX
+
+Workforce-matching platform connecting businesses with skilled workers through skill-based and geographic discovery.
+
+`TypeScript` `Full-Stack Development`
+
+[View Repository →](https://github.com/Vrushank2107/GeoMatchX)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🤝 SkillBridgeX
+
+Collaborative skill-exchange and learning platform connecting students, professionals, and mentors to bridge theoretical knowledge with practical experience.
+
+`TypeScript` `Full-Stack Development`
+
+[View Repository →](https://github.com/Vrushank2107/SkillBridgeX)
+
+\</td>
+\</tr>
+\</table>
+
+\<details> \<summary>\<b>Explore additional projects\</b>\</summary>
+
+| Project                                                                               | Description                                        |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| [Phytohunt](https://github.com/Vrushank2107/Phytohunt)                                | Gamified environmental and biodiversity platform   |
+| [Baroda Youth Federation](https://github.com/Vrushank2107/baroda-youth-federation)    | Youth development and social initiatives platform  |
+| [Akshar Retubing LLP](https://github.com/Vrushank2107/Akshar-Retubing-LLP)            | Professional industrial website                    |
+| [DayFlow](https://github.com/Vrushank2107/DayFlow)                                    | Human Resource Management System                   |
+| [Attendance System](https://github.com/Vrushank2107/Attendance-system)                | Spring Boot attendance management API              |
+| [Smart Event Ticketing](https://github.com/Vrushank2107/Smart-Event-Ticketing-System) | Event booking, QR tickets, and waitlist automation |
+| [Smart Inventory](https://github.com/Vrushank2107/Smart-Inventory-Management-System)  | Inventory and order management                     |
+| [CV Generator](https://github.com/Vrushank2107/CV-Generator)                          | Professional CV generation application             |
+| [Fraction-Fi](https://github.com/Vrushank2107/Fraction-Fi)                            | Blockchain-based fractional asset ownership        |
+| [Traffic AI](https://github.com/Vrushank2107/Traffic-AI-System)                       | Deep learning-based traffic accident detection     |
+| [Skill Swap Platform](https://github.com/Vrushank2107/Skill-Swap-Platform)            | Peer-to-peer skill exchange                        |
+| [Portfolio Website](https://github.com/Vrushank2107/Portfolio-Website)                | Personal portfolio website                         |
+
+\</details>
 
 ---
 
-## 🧪 Online Examination System
-🔹 MERN-stack online examination platform  
-🔹 Role-based authentication and timed exams  
-🔹 Real-time leaderboard and PDF question bank support  
+## `$ systemctl status homelab`
 
----
+I maintain a personal homelab to gain practical experience with Linux administration, networking, virtualization, infrastructure management, and self-hosted services.
 
-## 🎓 Attendance Management System
-🔹 Smart attendance platform built using Java + Spring Boot  
-🔹 Authentication, analytics, reports, and student/course CRUD  
-🔹 REST APIs with scalable backend architecture  
-
----
-
-# 📚 Core Computer Science Concepts
-
-✔ Object Oriented Programming (OOP)  
-✔ Database Management Systems (DBMS)  
-✔ Operating Systems  
-✔ Data Structures & Algorithms  
-✔ Computer Networks Basics  
-✔ REST APIs & Backend Development  
-✔ Authentication & Authorization  
-✔ Linux & Shell Scripting  
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vrushank2107&show_icons=true&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrushank2107&layout=compact&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img height="180em" src="https://streak-stats.demolab.com?user=Vrushank2107&theme=tokyonight"/>
-</p>
-
----
-
-# 🏆 GitHub Achievements
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Vrushank2107&theme=tokyonight&margin-w=15&margin-h=15"/>
-</p>
-
----
-
-# 📈 Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vrushank2107&theme=tokyo-night"/>
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/Vrushank2107">
-<img src="https://skillicons.dev/icons?i=github" height="50"/>
-</a>
-
-<a href="https://www.linkedin.com/in/vrushank-solanki-226953347?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-<img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
-</a>
-
-<a href="mailto:vrushank6272@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="50"/>
-</a>
-
-</p>
-
-<p align="center">
-📧 vrushank6272@gmail.com
-</p>
-
----
-
-# ⚡ Current Focus
-
-✅ Full Stack Development  
-✅ Backend Engineering with Spring Boot & Node.js  
-✅ AI & Deep Learning Projects  
-✅ Cybersecurity & Ethical Hacking  
-✅ Scalable Production-Level Applications  
-✅ Improving DSA & Problem Solving Skills  
-
----
-
-# 🎯 2026 Goals
-
-🚀 Contribute to Open Source Projects  
-🚀 Build SaaS & AI-based Applications  
-🚀 Improve Competitive Programming Skills  
-🚀 Learn Advanced Cybersecurity Concepts  
-🚀 Become a Strong Software Engineer  
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer"/>
-</p>
+```text
+┌────────────────────────────────────────────┐
+│             HOMELAB ENVIRONMENT            │
+├────────────────────────────────────────────┤
+│ Operating Systems : Ubuntu Server / Kali   │
+│ Containers        : Docker                 │
+│ Reverse Proxy     : Caddy                  │
+│ Networking        : Tailscale              │
+│ Remote Access     : SSH                    │
+│ Monitoring        : Beszel                 │
+│ Virtualization    : KVM / QEMU / libvirt   │
+│ Self-hosting      : Nextcloud & services   │
+├────────────────────────────────────────────┤
+│ PURPOSE : Learn by building and operating  │
+└────────────────────────────────────────────┘
 ```
+
+**Explore:** [Homelab Portal](https://github.com/Vrushank2107/homelab-portal)
+
+## `$ ls ~/tech-stack`
+
+### Programming Languages
+
+\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,ts&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,js,ts\&theme=dark)"/> \</p>
+
+### Frontend Development
+
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap\&theme=dark)"/> \</p>
+
+### Backend Development
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi\&theme=dark)"/> \</p>
+
+### Databases & ORM
+
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma\&theme=dark)"/> \</p>
+
+### Infrastructure & Development Tools
+
+\<p> \<img src="[https://skillicons.dev/icons?i=linux,bash,docker,git,github,githubactions,aws,nginx,vercel,postman&theme=dark](https://skillicons.dev/icons?i=linux,bash,docker,git,github,githubactions,aws,nginx,vercel,postman\&theme=dark)"/> \</p>
+
+---
+
+## `$ cat learning-roadmap.md`
+
+Working towards becoming an **AI-resilient Cloud-Native Platform Engineer with a strong security foundation**.
+
+| Area           | Current Direction                       |
+| -------------- | --------------------------------------- |
+| Programming    | C++, Python, Go                         |
+| Systems        | Linux, Bash, OS, Networking             |
+| Backend        | APIs, databases, distributed systems    |
+| Cloud          | AWS and cloud architecture              |
+| Infrastructure | Docker, Kubernetes, Terraform           |
+| Security       | Cloud security, DevSecOps               |
+| AI             | LLMs, intelligent agents, AI automation |
+
+**Currently focusing on:** Linux fundamentals, networking, systems programming, and backend engineering.
+
+## `$ git log --stats`
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Vrushank2107&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&bg_color=080F1C](https://github-readme-stats.vercel.app/api?username=Vrushank2107\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9\&bg_color=080F1C)" alt="GitHub statistics"/>
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vrushank2107&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&bg_color=080F1C](https://github-readme-stats.vercel.app/api/top-langs/?username=Vrushank2107\&layout=compact\&theme=transparent\&hide_border=true\&title_color=38BDF8\&text_color=C9D1D9\&bg_color=080F1C)" alt="Most used languages"/>
+
+\<img src="[https://streak-stats.demolab.com?user=Vrushank2107&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=94A3B8&background=080F1C](https://streak-stats.demolab.com?user=Vrushank2107\&theme=transparent\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=C9D1D9\&dates=94A3B8\&background=080F1C)" alt="GitHub contribution streak"/>
+
+\</div>
+
+---
+
+## `$ connect --with-vrushank`
+
+\<div align="center">
+
+\<a href="[https://github.com/Vrushank2107](https://github.com/Vrushank2107)">
+\<img src="[https://img.shields.io/badge/GitHub-Profile-080F1C?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-Profile-080F1C?style=for-the-badge\&logo=github\&logoColor=38BDF8)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/vrushank-solanki-226953347/](https://www.linkedin.com/in/vrushank-solanki-226953347/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-080F1C?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-Connect-080F1C?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)"/>
+\</a>
+\<a href="mailto\:vrushank6272\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contact-080F1C?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/Gmail-Contact-080F1C?style=for-the-badge\&logo=gmail\&logoColor=38BDF8)"/>
+\</a>
+
+\<br/>\<br/>
+
+**Open to learning, collaboration, and interesting engineering projects.**
+
+\<br/>
+
+*"Understand the systems. Build the software. Automate the infrastructure. Secure everything."*
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:102A43,100:087E9B&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080F1C,50:102A43,100:087E9B\&height=110\&section=footer)" width="100%" alt="Midnight footer"/>
+
+\<sub>Designed & maintained by Vrushank Solanki · 2026\</sub>
+
+\</div>
