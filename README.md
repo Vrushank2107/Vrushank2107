@@ -1,8 +1,8 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:102A43,100:087E9B&height=190&section=header&text=VRUSHANK%20SOLANKI&fontSize=42&fontColor=E2F3FF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20CLOUD%20%7C%20SECURITY&descSize=14&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080F1C,50:102A43,100:087E9B\&height=190\&section=header\&text=VRUSHANK%20SOLANKI\&fontSize=42\&fontColor=E2F3FF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20CLOUD%20%7C%20SECURITY\&descSize=14\&descAlignY=58\&animation=fadeIn)" width="100%" alt="Midnight engineering banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:102A43,100:087E9B&height=190&section=header&text=VRUSHANK%20SOLANKI&fontSize=42&fontColor=E2F3FF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%7C%20CLOUD%20%7C%20SECURITY&descSize=14&descAlignY=58&animation=fadeIn" width="100%" alt="Midnight engineering banner"/>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Software+%26+Backend+Engineering;AI-Powered+Systems+%26+Intelligent+Agents;Cloud-Native+%26+Platform+Engineering;Linux+%7C+Infrastructure+%7C+Cybersecurity](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Computer+Engineering+Student;Software+%26+Backend+Engineering;AI-Powered+Systems+%26+Intelligent+Agents;Cloud-Native+%26+Platform+Engineering;Linux+%7C+Infrastructure+%7C+Cybersecurity)" alt="Typing animation"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Software+%26+Backend+Engineering;AI-Powered+Systems+%26+Intelligent+Agents;Cloud-Native+%26+Platform+Engineering;Linux+%7C+Infrastructure+%7C+Cybersecurity" alt="Typing animation"/>
 
 # Hi, I'm Vrushank Solanki 👋
 
@@ -10,20 +10,9 @@
 
 **Building intelligent software, reliable infrastructure, and secure systems.**
 
-\<p>
-\<a href="[https://github.com/Vrushank2107](https://github.com/Vrushank2107)">
-\<img src="[https://img.shields.io/github/followers/Vrushank2107?style=for-the-badge&logo=github&label=Followers&color=0E7490&labelColor=080F1C](https://img.shields.io/github/followers/Vrushank2107?style=for-the-badge\&logo=github\&label=Followers\&color=0E7490\&labelColor=080F1C)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/vrushank-solanki-226953347/](https://www.linkedin.com/in/vrushank-solanki-226953347/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080F1C](https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=080F1C)"/>
-\</a>
-\<a href="mailto\:vrushank6272\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080F1C](https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=080F1C)"/>
-\</a>
-\<img src="[https://komarev.com/ghpvc/?username=Vrushank2107&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Vrushank2107\&style=for-the-badge\&color=0E7490\&label=PROFILE+VIEWS)"/>
-\</p>
+<p> <a href="https://github.com/Vrushank2107"> <img src="https://img.shields.io/github/followers/Vrushank2107?style=for-the-badge&logo=github&label=Followers&color=0E7490&labelColor=080F1C"/> </a> <a href="https://www.linkedin.com/in/vrushank-solanki-226953347/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080F1C"/> </a> <a href="mailto:vrushank6272@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080F1C"/> </a> <img src="https://komarev.com/ghpvc/?username=Vrushank2107&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS"/> </p>
 
-\</div>
+</div>
 
 ---
 
@@ -45,9 +34,7 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 
 ## `$ cat engineering-focus.txt`
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table> <tr> <td width="50%" valign="top">
 
 ### ◈ Software Engineering
 
@@ -57,8 +44,7 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 - Database design
 - System design
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### ◈ Cloud & Infrastructure
 
@@ -68,10 +54,7 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 - Infrastructure automation
 - Monitoring and reliability
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td> </tr> <tr> <td width="50%" valign="top">
 
 ### ◈ AI Engineering
 
@@ -81,8 +64,7 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 - Intelligent model routing
 - Autonomous agents and memory
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### ◈ Security Engineering
 
@@ -92,9 +74,7 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 - Authentication and authorization
 - Infrastructure security
 
-\</td>
-\</tr>
-\</table>
+</td> </tr> </table>
 
 ---
 
@@ -102,9 +82,7 @@ My long-term engineering direction is **AI-Resilient Cloud-Native Platform Engin
 
 ### 01 — AI & Intelligent Systems
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table> <tr> <td width="50%" valign="top">
 
 ### 🤖 JARVIS
 
@@ -116,8 +94,7 @@ Personal AI assistant featuring persistent memory, voice interaction, hybrid loc
 
 [View Repository →](https://github.com/Vrushank2107/Jarvis)
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### 🛡️ NetSage
 
@@ -129,10 +106,7 @@ AI-driven multi-vendor network security compliance auditor that analyzes Cisco a
 
 [View Repository →](https://github.com/Vrushank2107/NetSage)
 
-\</td>
-\</tr>
-\<tr>
-\<td colspan="2">
+</td> </tr> <tr> <td colspan="2">
 
 ### 🧬 Respiratory Disease Classification
 
@@ -142,15 +116,11 @@ Academic machine learning and deep learning project focused on respiratory disea
 
 [View Repository →](https://github.com/Vrushank2107/Respiratory-Disease-Classification)
 
-\</td>
-\</tr>
-\</table>
+</td> </tr> </table>
 
 ### 02 — Infrastructure & Systems Engineering
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table> <tr> <td width="50%" valign="top">
 
 ### ☁️ Homelab Portal
 
@@ -162,8 +132,7 @@ Self-hosted Ubuntu Server management and monitoring dashboard featuring real-tim
 
 [View Repository →](https://github.com/Vrushank2107/homelab-portal)
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### 🔗 CoreLink
 
@@ -175,10 +144,7 @@ Secure cross-platform remote computer management platform featuring real-time de
 
 [View Repository →](https://github.com/Vrushank2107/CoreLink)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td> </tr> <tr> <td width="50%" valign="top">
 
 ### 🖥️ BootLink
 
@@ -190,8 +156,7 @@ Mobile application for remotely managing a dual-boot Linux PC through SSH and Ta
 
 [View Repository →](https://github.com/Vrushank2107/BootLink)
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### ⚙️ CoreLink API & Gateway
 
@@ -203,15 +168,11 @@ Backend and real-time communication infrastructure for CoreLink, featuring REST 
 
 [API Repository →](https://github.com/Vrushank2107/CoreLink-Api) · [Gateway →](https://github.com/Vrushank2107/CoreLink-Gateway)
 
-\</td>
-\</tr>
-\</table>
+</td> </tr> </table>
 
 ### 03 — Full-Stack Applications
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table> <tr> <td width="50%" valign="top">
 
 ### 📦 AssetFlow
 
@@ -221,8 +182,7 @@ Enterprise asset and resource management platform supporting asset tracking, res
 
 [View Repository →](https://github.com/Vrushank2107/assetflow)
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### 🌍 GlobeTrotter
 
@@ -232,10 +192,7 @@ Personalized travel planning platform for discovering destinations, organizing m
 
 [View Repository →](https://github.com/Vrushank2107/GlobeTrotter)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td> </tr> <tr> <td width="50%" valign="top">
 
 ### 📍 GeoMatchX
 
@@ -245,8 +202,7 @@ Workforce-matching platform connecting businesses with skilled workers through s
 
 [View Repository →](https://github.com/Vrushank2107/GeoMatchX)
 
-\</td>
-\<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### 🤝 SkillBridgeX
 
@@ -256,13 +212,11 @@ Collaborative skill-exchange and learning platform connecting students, professi
 
 [View Repository →](https://github.com/Vrushank2107/SkillBridgeX)
 
-\</td>
-\</tr>
-\</table>
+</td> </tr> </table>
 
-\<details> \<summary>\<b>Explore additional projects\</b>\</summary>
+<details> <summary><b>Explore additional projects</b></summary>
 
-| Project                                                                               | Description                                        |
+| **Project**                                                                           | **Description**                                    |
 | ------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | [Phytohunt](https://github.com/Vrushank2107/Phytohunt)                                | Gamified environmental and biodiversity platform   |
 | [Baroda Youth Federation](https://github.com/Vrushank2107/baroda-youth-federation)    | Youth development and social initiatives platform  |
@@ -277,7 +231,7 @@ Collaborative skill-exchange and learning platform connecting students, professi
 | [Skill Swap Platform](https://github.com/Vrushank2107/Skill-Swap-Platform)            | Peer-to-peer skill exchange                        |
 | [Portfolio Website](https://github.com/Vrushank2107/Portfolio-Website)                | Personal portfolio website                         |
 
-\</details>
+</details>
 
 ---
 
@@ -285,7 +239,7 @@ Collaborative skill-exchange and learning platform connecting students, professi
 
 I maintain a personal homelab to gain practical experience with Linux administration, networking, virtualization, infrastructure management, and self-hosted services.
 
-```text
+```
 ┌────────────────────────────────────────────┐
 │             HOMELAB ENVIRONMENT            │
 ├────────────────────────────────────────────┤
@@ -300,6 +254,7 @@ I maintain a personal homelab to gain practical experience with Linux administra
 ├────────────────────────────────────────────┤
 │ PURPOSE : Learn by building and operating  │
 └────────────────────────────────────────────┘
+
 ```
 
 **Explore:** [Homelab Portal](https://github.com/Vrushank2107/homelab-portal)
@@ -308,23 +263,23 @@ I maintain a personal homelab to gain practical experience with Linux administra
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,ts&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,js,ts\&theme=dark)"/> \</p>
+<p> <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts&theme=dark"/> </p>
 
 ### Frontend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap\&theme=dark)"/> \</p>
+<p> <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark"/> </p>
 
 ### Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi\&theme=dark)"/> \</p>
+<p> <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark"/> </p>
 
 ### Databases & ORM
 
-\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma\&theme=dark)"/> \</p>
+<p> <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma&theme=dark"/> </p>
 
 ### Infrastructure & Development Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=linux,bash,docker,git,github,githubactions,aws,nginx,vercel,postman&theme=dark](https://skillicons.dev/icons?i=linux,bash,docker,git,github,githubactions,aws,nginx,vercel,postman\&theme=dark)"/> \</p>
+<p> <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,github,githubactions,aws,nginx,vercel,postman&theme=dark"/> </p>
 
 ---
 
@@ -332,7 +287,7 @@ I maintain a personal homelab to gain practical experience with Linux administra
 
 Working towards becoming an **AI-resilient Cloud-Native Platform Engineer with a strong security foundation**.
 
-| Area           | Current Direction                       |
+| **Area**       | **Current Direction**                   |
 | -------------- | --------------------------------------- |
 | Programming    | C++, Python, Go                         |
 | Systems        | Linux, Bash, OS, Networking             |
@@ -346,44 +301,36 @@ Working towards becoming an **AI-resilient Cloud-Native Platform Engineer with a
 
 ## `$ git log --stats`
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Vrushank2107&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&bg_color=080F1C](https://github-readme-stats.vercel.app/api?username=Vrushank2107\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9\&bg_color=080F1C)" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vrushank2107&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&bg_color=080F1C" alt="GitHub statistics"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vrushank2107&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&bg_color=080F1C](https://github-readme-stats.vercel.app/api/top-langs/?username=Vrushank2107\&layout=compact\&theme=transparent\&hide_border=true\&title_color=38BDF8\&text_color=C9D1D9\&bg_color=080F1C)" alt="Most used languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrushank2107&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&bg_color=080F1C" alt="Most used languages"/>
 
-\<img src="[https://streak-stats.demolab.com?user=Vrushank2107&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=94A3B8&background=080F1C](https://streak-stats.demolab.com?user=Vrushank2107\&theme=transparent\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=C9D1D9\&dates=94A3B8\&background=080F1C)" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=Vrushank2107&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=94A3B8&background=080F1C" alt="GitHub contribution streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## `$ connect --with-vrushank`
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Vrushank2107](https://github.com/Vrushank2107)">
-\<img src="[https://img.shields.io/badge/GitHub-Profile-080F1C?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-Profile-080F1C?style=for-the-badge\&logo=github\&logoColor=38BDF8)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/vrushank-solanki-226953347/](https://www.linkedin.com/in/vrushank-solanki-226953347/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-080F1C?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-Connect-080F1C?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)"/>
-\</a>
-\<a href="mailto\:vrushank6272\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-080F1C?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/Gmail-Contact-080F1C?style=for-the-badge\&logo=gmail\&logoColor=38BDF8)"/>
-\</a>
+<a href="https://github.com/Vrushank2107"> <img src="https://img.shields.io/badge/GitHub-Profile-080F1C?style=for-the-badge&logo=github&logoColor=38BDF8"/> </a> <a href="https://www.linkedin.com/in/vrushank-solanki-226953347/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-080F1C?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/> </a> <a href="mailto:vrushank6272@gmail.com"> <img src="https://img.shields.io/badge/Gmail-Contact-080F1C?style=for-the-badge&logo=gmail&logoColor=38BDF8"/> </a>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Open to learning, collaboration, and interesting engineering projects.**
 
-\<br/>
+<br/>
 
 *"Understand the systems. Build the software. Automate the infrastructure. Secure everything."*
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:102A43,100:087E9B&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080F1C,50:102A43,100:087E9B\&height=110\&section=footer)" width="100%" alt="Midnight footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:102A43,100:087E9B&height=110&section=footer" width="100%" alt="Midnight footer"/>
 
-\<sub>Designed & maintained by Vrushank Solanki · 2026\</sub>
+<sub>Designed & maintained by Vrushank Solanki · 2026</sub>
 
-\</div>
+</div>
